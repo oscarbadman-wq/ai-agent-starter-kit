@@ -1,0 +1,9 @@
+# member-generated, never commit
+node_modules/
+.li-outreach-profile/
+contacted.json
+*.env
+.env*
+studio-discovery.md
+build-plan-*.md
+.DS_Store
