@@ -1,8 +1,8 @@
-# Agent Starter Kit
+# Agentic GTM Starter Kit
 
-A private kit for operators standing up their own AI agent. Everything in one place: the business interview to give your agent a brain, and two production-grade skeletons (LinkedIn outreach, and an image + video studio) you point your own agent at and adapt to your setup.
+A free kit for operators standing up their own AI agent. Everything in one place: the business interview to give your agent a brain, two production-grade skeletons (LinkedIn outreach, and an image + video studio) you point your own agent at and adapt to your setup, a session-handover skill so long jobs survive across sessions, and a skill-builder that teaches your agent to write good skills of its own.
 
-This repo is private and shared with you directly. Please keep it inside the group.
+This repo is public. Use it, fork it, share it with an operator who needs it.
 
 ## How to use this kit
 
@@ -52,6 +52,28 @@ Turns your agent into an AI image and video studio (built on Higgsfield): from a
 
 ---
 
+## 4. Session handover
+
+`session-handover/SKILL.md`
+
+Save any in-flight task to a small handover file, then resume it in a fresh session for a fraction of the tokens. One file per task: state, the open item, verified commands, and the short list of files a fresh session actually needs. Your agent saves before context runs out, then resumes without re-reading the project.
+
+- Works in any CLI agent; it detects where your agent keeps state and sets itself up on first run.
+- Pairs with everything above: the interview, the skeletons, and any long build.
+
+---
+
+## 5. Skill builder
+
+`skill-builder/SKILL.md`
+
+Teaches your agent to write high-quality skills of its own: the routing-grade description, right-sized structure, worked examples, failure branches, and testing before shipping. Once your agent can build good skills, every repeated task in your business becomes a one-time build.
+
+- Written for Claude Code's skill format; the principles carry to any agent that supports reusable instructions.
+- Use it after the business interview: the best first skills encode the processes the interview surfaced.
+
+---
+
 ## Questions
 
-Drop them in the community and we will help.
+Drop them in the Open Operator community and we will help. Not a member? Open a GitHub issue on this repo.
